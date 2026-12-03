@@ -96,7 +96,7 @@ Algorithm lead, Team X-Vision (Institute of Automation, CAS).
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Internship</div><img src='images/intern_mri_clip.jpg' alt="Abdominal MRI foundation model" width="100%"></div></div>
+<div class='paper-box'>
 <div class='paper-box-text' markdown="1">
 
 **Multi-phase Abdominal MRI 3D-CLIP Foundation Model** (Research intern, Zidong Taichu Foundation Model Center, CASIA, 2025.03 - 2025.09)
