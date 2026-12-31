@@ -2,6 +2,7 @@
 permalink: /
 title: ""
 excerpt: ""
+lang: en
 author_profile: true
 redirect_from: 
   - /about/
@@ -28,7 +29,7 @@ For collaborations or questions, feel free to reach me at zhangrunxun2026[at]ia.
 - *2024.10*: &nbsp;🏆 Received the **National Scholarship** (top 0.2% nationwide).
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/fig_cieg.jpg' alt="CIEG" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='/images/fig_cieg.jpg' alt="CIEG" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Not All Evidence Is Admissible: Evidence Governance for Tool-Augmented Medical Agents](https://arxiv.org/abs/2611.22169)
@@ -40,7 +41,7 @@ For collaborations or questions, feel free to reach me at zhangrunxun2026[at]ia.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 Highlight</div><img src='images/fig_morphseek.jpg' alt="MorphSeek" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 Highlight</div><img src='/images/fig_morphseek.jpg' alt="MorphSeek" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [MorphSeek: Fine-grained Latent Representation-Level Policy Optimization for Deformable Image Registration](https://arxiv.org/abs/2511.17392)
@@ -53,7 +54,7 @@ For collaborations or questions, feel free to reach me at zhangrunxun2026[at]ia.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICICM 2025 Oral</div><img src='images/icicm_pa.jpg' alt="PA" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICICM 2025 Oral</div><img src='/images/icicm_pa.jpg' alt="PA" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [A 2.4–2.6 GHz CMOS High Linearity Power Amplifier with MGTR and Harmonic Trap Techniques](https://ieeexplore.ieee.org/abstract/document/11316054)
@@ -70,7 +71,7 @@ For collaborations or questions, feel free to reach me at zhangrunxun2026[at]ia.
 
 # 🛠 Projects
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Competition</div><img src='images/mic2026_award_talk.jpg' alt="Award ceremony talk, Nanning" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Competition</div><img src='/images/mic2026_award_talk.jpg' alt="Award ceremony talk, Nanning" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **Multi-Detector Consensus for Chest X-ray Screening** (2026 National Medical Insurance Imaging AI Competition, Track 8)
@@ -86,7 +87,7 @@ Algorithm lead, Team X-Vision (Institute of Automation, CAS).
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Clinical</div><img src='images/ccr2026_experts.jpg' alt="CCR 2026 with radiology experts" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Clinical</div><img src='/images/ccr2026_experts.jpg' alt="CCR 2026 with radiology experts" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **From Competition to Clinic: Recognition by Radiology Experts** (CCR 2026 Champions Forum, Beijing)
@@ -108,7 +109,7 @@ Algorithm lead, Team X-Vision (Institute of Automation, CAS).
 
 # 🧪 Earlier Work
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TSMC 65nm Tape-out</div><img src='images/sar_adc_layout.jpg' alt="SAR ADC layout" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TSMC 65nm Tape-out</div><img src='/images/sar_adc_layout.jpg' alt="SAR ADC layout" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **4-channel 8-bit 800 MSPS Time-Interleaved SAR ADC** (TSMC 65nm, 2024.11 - 2026.01)
@@ -122,7 +123,7 @@ Core member, Mixed-Signal Integrated Systems Lab, Sun Yat-sen University.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">RF Design</div><img src='images/nbiot_tx.jpg' alt="NB-IoT transmitter architecture" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">RF Design</div><img src='/images/nbiot_tx.jpg' alt="NB-IoT transmitter architecture" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **RF Transmitters and Power Amplifiers** (2023.12 - 2025.12)

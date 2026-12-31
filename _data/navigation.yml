@@ -1,18 +1,37 @@
 ﻿main:
   - title: "About Me"
-    url: "/#about-me"
+    url: "#about-me"
 
   - title: "News"
-    url: "/#-news"
+    url: "#-news"
 
   - title: "Publications"
-    url: "/#-publications"
+    url: "#-publications"
 
   - title: "Projects"
-    url: "/#-projects"
+    url: "#-projects"
 
   - title: "Honors and Awards"
-    url: "/#-honors-and-awards"
+    url: "#-honors-and-awards"
 
   - title: "Educations"
-    url: "/#-educations"
+    url: "#-educations"
+
+main_zh:
+  - title: "关于我"
+    url: "#about-me"
+
+  - title: "最新动态"
+    url: "#news"
+
+  - title: "发表论文"
+    url: "#publications"
+
+  - title: "项目经历"
+    url: "#projects"
+
+  - title: "荣誉奖项"
+    url: "#honors"
+
+  - title: "教育背景"
+    url: "#educations"
